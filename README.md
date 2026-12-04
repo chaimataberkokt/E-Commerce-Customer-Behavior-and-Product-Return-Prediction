@@ -1,6 +1,6 @@
 # Customer Behavior and Product Returns
 
-This project analyzes delivery data from Algeria to understand order outcomes,
+This project analyzes E-commerce delivery data from Algeria to understand order outcomes,
 identify factors associated with failed deliveries, segment customer behavior,
 and explore models for predicting whether an order is delivered or returned.
 
