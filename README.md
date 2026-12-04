@@ -17,7 +17,7 @@ and explore models for predicting whether an order is delivered or returned.
 ```
 
 The report and source datasets are intentionally excluded from this repository.
-The notebook expects these files locally in a `Data/` directory:
+The notebook expects these files locally in the `Data/` directory:
 
 - `delivered_csv.csv`
 - `returned_csv.csv`
